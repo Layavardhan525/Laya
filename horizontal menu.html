@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HTML Page</title>
+<style>
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #f1f1f1;
+  display: flex;
+}
+
+li {
+  position: relative;
+}
+
+li a, .dropdownbtn {
+  display: block;
+  color: white;
+  background-color: rgb(67, 232, 7);
+  padding: 14px 20px;
+  text-decoration: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+li a:hover, .dropdownbtn:hover {
+  background-color: blue;
+  color: black;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  min-width: 160px;
+  box-shadow: 5px 5px 10px 16px rgba(0,0,0,0.3);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+li.dropdown:hover .dropdown-content {
+  display: block;
+}
+</style>
+</head>
+<body>
+
+<ul>
+  <li><a href="#">Home</a></li>
+  <li><a href="#">About Us</a></li>
+  <li><a href="#">Contact</a></li>
+  <li><a href="#">Login</a></li>
+  <li class="dropdown">
+    <button class="dropdownbtn">Dropdown</button>
+    <div class="dropdown-content">
+      <a href="#">LINK1</a>
+      <a href="#">LINK2</a>
+      <a href="#">LINK3</a>
+      <a href="#">LINK4</a>
+      <a href="#">LINK5</a>
+    </div>
+  </li>
+</ul>
+
+<p>
+  Laya vardhan<br>
+  bharath<br>
+  hari<br>
+  klu university<br>
+</p>
+
+</body>
+</html>
